@@ -1,76 +1,72 @@
 <div align="center">
 
-<h1><code>atandritC</code> <span style="color:#39FF14">/</span> <code>developer-profile</code></h1>
+<img src="./assets/profile-banner.svg" width="100%" alt="Atandrit Chatterjee — Software Engineer and Product Management"/>
 
-<p>
-  <a href="https://readme-typing-svg.demolab.com">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Atandrit+Chatterjee.;Software+Engineer+%7C+AI+Enthusiast;Building+backend+systems+and+LLM+applications.;Exploring+RAG%2C+AI+agents%2C+and+reliable+AI+services."
-      alt="Typing animation introducing Atandrit and his interests"
-    />
-  </a>
-</p>
-
-<a href="https://linkedin.com/in/atandrit-chatterjee">
-  <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
-</a>
-<a href="https://instagram.com/atandrit._">
-  <img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"/>
-</a>
-<a href="https://x.com/languorous_exe">
-  <img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=F0F6FC" alt="X"/>
-</a>
 <br/>
-<a href="https://ask-atandrit.vercel.app">
-  <img src="https://img.shields.io/badge/Ask.Atandrit-161B22?style=for-the-badge&logo=vercel&logoColor=00C7B7" alt="Ask.Atandrit"/>
-</a>
 
-<h3><code>// ABOUT</code></h3>
+<a href="https://linkedin.com/in/atandrit-chatterjee"><img src="https://img.shields.io/badge/LinkedIn-653348?style=for-the-badge&logo=linkedin&logoColor=F2E4DE" alt="LinkedIn"/></a>
+<a href="https://instagram.com/atandrit._"><img src="https://img.shields.io/badge/Instagram-914955?style=for-the-badge&logo=instagram&logoColor=F2E4DE" alt="Instagram"/></a>
+<a href="https://x.com/languorous_exe"><img src="https://img.shields.io/badge/X-653348?style=for-the-badge&logo=x&logoColor=F2E4DE" alt="X"/></a>
+<a href="https://ask-atandrit.vercel.app"><img src="https://img.shields.io/badge/Ask.Atandrit-914955?style=for-the-badge&logo=vercel&logoColor=F2E4DE" alt="Ask Atandrit"/></a>
 
-<p>
-I'm Atandrit, a software engineer who enjoys building backend systems and working with AI.
-I'm interested in LLM applications, retrieval-augmented generation, and reliable services
-that connect models to useful tools and data.
-</p>
+<br/>
 
-<h3><code>// TECH STACK</code></h3>
+<sub>01 / ABOUT</sub>
+<h2>Who Am I</h2>
+</div>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
-  <img src="https://img.shields.io/badge/LangGraph-161B22?style=for-the-badge&logo=langchain&logoColor=1C8D73" alt="LangGraph"/>
-</p>
+I'm Atandrit Chatterjee, a software engineer interested in the intersection of engineering and product management. I enjoy building backend systems and AI applications that turn complex problems into useful experiences.
 
-<p>
-  <img src="https://img.shields.io/badge/RAG-161B22?style=for-the-badge&logoColor=39FF14" alt="RAG"/>
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/REST_APIs-161B22?style=for-the-badge&logoColor=00C7B7" alt="REST APIs"/>
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
-</p>
+My interests include LLM applications, retrieval-augmented generation, AI agents, and reliable services. I care about understanding the user problem, shaping the product, and building it well.
+
+> “The best products bring clear thinking and careful engineering together.”
+
+<div align="center">
+<sub>02 / TOOLKIT</sub>
+<h2>What I Work With</h2>
 
 <p>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Python-653348?style=for-the-badge&logo=python&logoColor=F2E4DE" alt="Python"/>
+<img src="https://img.shields.io/badge/Java-653348?style=for-the-badge&logo=openjdk&logoColor=F2E4DE" alt="Java"/>
+<img src="https://img.shields.io/badge/Spring_Boot-653348?style=for-the-badge&logo=springboot&logoColor=F2E4DE" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/FastAPI-653348?style=for-the-badge&logo=fastapi&logoColor=F2E4DE" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Pydantic-653348?style=for-the-badge&logo=pydantic&logoColor=F2E4DE" alt="Pydantic"/>
+<img src="https://img.shields.io/badge/LangGraph-653348?style=for-the-badge&logo=langchain&logoColor=F2E4DE" alt="LangGraph"/>
+</p>
+<p>
+<img src="https://img.shields.io/badge/RAG-653348?style=for-the-badge&logoColor=F2E4DE" alt="RAG"/>
+<img src="https://img.shields.io/badge/Qdrant-653348?style=for-the-badge&logo=qdrant&logoColor=F2E4DE" alt="Qdrant"/>
+<img src="https://img.shields.io/badge/PostgreSQL-653348?style=for-the-badge&logo=postgresql&logoColor=F2E4DE" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Docker-653348?style=for-the-badge&logo=docker&logoColor=F2E4DE" alt="Docker"/>
+<img src="https://img.shields.io/badge/REST_APIs-653348?style=for-the-badge&logoColor=F2E4DE" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/Maven-653348?style=for-the-badge&logo=apachemaven&logoColor=F2E4DE" alt="Maven"/>
+</p>
+<p>
+<img src="https://img.shields.io/badge/Postman-653348?style=for-the-badge&logo=postman&logoColor=F2E4DE" alt="Postman"/>
+<img src="https://img.shields.io/badge/Jira-653348?style=for-the-badge&logo=jira&logoColor=F2E4DE" alt="Jira"/>
+<img src="https://img.shields.io/badge/Git-653348?style=for-the-badge&logo=git&logoColor=F2E4DE" alt="Git"/>
+<img src="https://img.shields.io/badge/Vercel-653348?style=for-the-badge&logo=vercel&logoColor=F2E4DE" alt="Vercel"/>
 </p>
 
-<h3><code>// GITHUB ACTIVITY</code></h3>
+<sub>03 / ACTIVITY</sub>
+<h2>Contributions</h2>
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/atandritC/atandritC/output/github-contribution-grid-snake-dark.svg"
-  />
-  <img
-    src="https://raw.githubusercontent.com/atandritC/atandritC/output/github-contribution-grid-snake.svg"
-    alt="Snake animation eating the contribution graph"
-  />
-</picture>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=atandritC&bg_color=f7eeeb&color=653348&line=914955&point=653348&area=true&area_color=d9a3a3&hide_border=true&custom_title=GitHub%20Activity" width="100%" alt="GitHub activity graph"/>
+
+<sub>04 / AT A GLANCE</sub>
+<h2>Numbers</h2>
+
+<img src="https://github-readme-stats.vercel.app/api?username=atandritC&show_icons=true&bg_color=f7eeeb&title_color=653348&text_color=653348&icon_color=914955&border_color=d9a3a3" alt="GitHub profile statistics"/>
+
+<sub>05 / CONTACT</sub>
+<h2>Find Me</h2>
+
+<a href="https://linkedin.com/in/atandrit-chatterjee">LinkedIn</a> ·
+<a href="https://instagram.com/atandrit._">Instagram</a> ·
+<a href="https://x.com/languorous_exe">X</a> ·
+<a href="https://ask-atandrit.vercel.app">Ask.Atandrit</a>
+
+<br/><br/>
+<sub>Atandrit Chatterjee · Engineering &amp; Product</sub>
 
 </div>
