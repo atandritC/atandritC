@@ -75,7 +75,7 @@ I care about understanding the user's problem first, shaping the product around 
 
 <a href="https://linkedin.com/in/atandrit-chatterjee"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>
 <a href="https://instagram.com/atandrit._"><img src="./assets/btn-instagram.svg" height="44" alt="Instagram"/></a>
-<a href="https://ask-atandrit.vercel.app"><img src="./assets/btn-ask.svg" height="44" alt="Ask.Atandrit"/></a>
+<a href="atandrit-chatterjee.lovable.app/"><img src="./assets/btn-ask.svg" height="44" alt="My Portfolio"/></a>
 
 <br/><br/>
 
