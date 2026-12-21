@@ -73,9 +73,7 @@ I care about understanding the user's problem first, shaping the product around 
 
 <br/><br/>
 
-<sub>Outside of work</sub>
-
-🎬 [Letterboxd](https://letterboxd.com/_a_c_/) · Film diary
+<a href="https://letterboxd.com/_a_c_/"><img src="./assets/ticket-letterboxd.svg" width="360" alt="Outside of work — Letterboxd, my film diary"/></a>
 
 <br/><br/>
 
