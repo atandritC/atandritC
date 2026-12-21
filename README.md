@@ -46,6 +46,11 @@ I care about understanding the user's problem first, shaping the product around 
 <img src="https://img.shields.io/badge/Git-1A110C?style=for-the-badge&logo=git&logoColor=C9A15A" alt="Git"/>
 <img src="https://img.shields.io/badge/Vercel-1A110C?style=for-the-badge&logo=vercel&logoColor=C9A15A" alt="Vercel"/>
 </p>
+<p>
+<img src="https://img.shields.io/badge/Cursor-1A110C?style=for-the-badge&logo=cursor&logoColor=C9A15A" alt="Cursor"/>
+<img src="https://img.shields.io/badge/Claude_Code-1A110C?style=for-the-badge&logo=claude&logoColor=C9A15A" alt="Claude Code"/>
+<img src="https://img.shields.io/badge/Lovable-1A110C?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0M5QTE1QSIgZD0iTTEyIDIxcy04LTUuMi04LTExYTQuNSA0LjUgMCAwIDEgOC0yLjhBNC41IDQuNSAwIDAgMSAyMCAxMGMwIDUuOC04IDExLTggMTF6Ii8%2BPC9zdmc%2B" alt="Lovable"/>
+</p>
 
 <br/>
 
