@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f7eeeb"/><stop offset="1" stop-color="#ecd4d3"/></linearGradient></defs>
+<rect width="1000" height="300" rx="18" fill="url(#bg)"/>
+<g opacity=".95"><circle cx="848" cy="210" r="122" fill="#653348"/><circle cx="934" cy="106" r="81" fill="#efd5d5"/><circle cx="785" cy="65" r="48" fill="#914955"/><circle cx="726" cy="128" r="62" fill="#d9a3a3"/><circle cx="918" cy="227" r="46" fill="#f2e4de"/><circle cx="835" cy="101" r="25" fill="#e9e2d6"/></g>
+<path d="M48 244 H620" stroke="#b98287" stroke-width="1"/>
+<text x="48" y="67" fill="#914955" font-family="monospace" font-size="15" letter-spacing="4">PROFILE / 01</text>
+<text x="45" y="145" fill="#653348" font-family="Georgia,serif" font-size="60">Atandrit Chatterjee</text>
+<text x="49" y="202" fill="#653348" font-family="Arial,sans-serif" font-size="24">Software Engineer · Product Management</text>
+<text x="49" y="270" fill="#764454" font-family="monospace" font-size="13" letter-spacing="2">ENGINEERING  /  AI  /  PRODUCT</text>
+</svg>
