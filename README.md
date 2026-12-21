@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.png" width="100%" alt="Scholars gathered around a laptop by candlelight"/>
 
-<br/><br/>
+<br/>
 
 <img src="./assets/h-about.svg" width="100%" alt="01 · About me — Who Am I"/>
 
