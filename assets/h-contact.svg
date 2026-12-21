@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#3A2418" stop-opacity="0"/><stop offset="1" stop-color="#C2561C" stop-opacity=".7"/></linearGradient>
+<linearGradient id="r" x1="1" x2="0"><stop offset="0" stop-color="#3A2418" stop-opacity="0"/><stop offset="1" stop-color="#C2561C" stop-opacity=".7"/></linearGradient></defs>
+<text x="450.0" y="30" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="11" letter-spacing="5" fill="#C2561C">05 · CONTACT</text>
+<line x1="20" y1="72" x2="354.75" y2="72" stroke="url(#l)" stroke-width="1"/>
+<line x1="545.25" y1="72" x2="880" y2="72" stroke="url(#r)" stroke-width="1"/>
+<rect x="351.75" y="69" width="6" height="6" fill="#C9A15A" transform="rotate(45 354.75 72)"/>
+<rect x="542.25" y="69" width="6" height="6" fill="#C9A15A" transform="rotate(45 545.25 72)"/>
+<text x="450.0" y="84" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#E8DCC4">Find Me</text>
+</svg>

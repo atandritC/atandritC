@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="80" viewBox="0 0 300 80">
+<text x="70" y="26" font-family="'Segoe Print','Bradley Hand','Comic Sans MS',cursive" font-size="15" fill="#E8DCC4" transform="rotate(-3 70 26)">no forms,</text>
+<text x="82" y="46" font-family="'Segoe Print','Bradley Hand','Comic Sans MS',cursive" font-size="15" fill="#E8DCC4" transform="rotate(-3 82 46)">just say hi</text>
+<path d="M175 12 C215 10 225 40 190 58 L168 66" fill="none" stroke="#C2561C" stroke-width="1.6"/>
+<path d="M176 58 L166 67 L179 70" fill="none" stroke="#C2561C" stroke-width="1.6"/></svg>
