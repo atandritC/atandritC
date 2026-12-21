@@ -85,7 +85,7 @@ I care about understanding the user's problem first, shaping the product around 
 
 <a href="https://letterboxd.com/_a_c_/"><img src="./assets/ticket-letterboxd.svg" width="360" alt="Letterboxd — my film diary"/></a>
 
-<br/><br/>
+<br/>
 
 <sub>© Atandrit Chatterjee · Engineering &amp; Product</sub>
 
