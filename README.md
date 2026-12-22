@@ -83,7 +83,7 @@ I care about understanding the user's problem first, shaping the product around 
 
 <img src="./assets/h-outside.svg" width="100%" alt="06 · Off the clock — Outside of Work"/>
 
-<a href="https://letterboxd.com/_a_c_/"><img src="./assets/ticket-letterboxd.svg" width="360" alt="Letterboxd — my film diary"/></a>
+<a href="https://letterboxd.com/_qwert/"><img src="./assets/ticket-letterboxd.svg" width="360" alt="Letterboxd — my film diary"/></a>
 
 <br/>
 
